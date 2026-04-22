@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Portofolio Profesional | @taardkanra</title>
+    <!-- Tailwind CSS + Font Awesome + Google Fonts -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#0f172a',
+                        secondary: '#1e293b',
+                        accent: '#3b82f6',
+                        'accent-light': '#60a5fa',
+                        'accent-glow': '#2563eb',
+                        card: '#ffffff',
+                        darkcard: '#f8fafc'
+                    },
+                    fontFamily: {
+                        'sans': ['Inter', 'system-ui', 'Segoe UI', 'sans-serif'],
+                        'display': ['Poppins', 'Inter', 'sans-serif']
+                    },
+                    animation: {
+                        'fade-up': 'fadeUp 0.6s ease-out',
+                        'scale-on-hover': 'scaleHover 0.3s ease-in-out',
+                    },
+                    keyframes: {
+                        fadeUp: {
+                            '0%': { opacity: '0', transform: 'translateY(20px)' },
+                            '100%': { opacity: '1', transform: 'translateY(0)' },
+                        },
+                        scaleHover: {
+                            '0%': { transform: 'scale(1)' },
+                            '100%': { transform: 'scale(1.02)' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        html { scroll-behavior: smooth; }
+        body { background: linear-gradient(145deg, #f9fafc 0%, #f1f5f9 100%); }
+        .glass-nav {
+            background: rgba(255, 255, 255, 0.85);
+            backdrop-filter: blur(12px);
+            border-bottom: 1px solid rgba(59,130,246,0.15);
+            box-shadow: 0 4px 20px rgba(0,0,0,0.02);
+        }
+        .hover-card { transition: all 0.25s ease; }
+        .hover-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 30px -12px rgba(0, 0, 0, 0.12);
+        }
+        .section-title {
+            background: linear-gradient(135deg, #0f172a, #1e40af);
+            background-clip: text;
+            -webkit-background-clip: text;
+            color: transparent;
+        }
+        .badge-skill { transition: all 0.2s ease; }
+        .badge-skill:hover {
+            transform: scale(1.02);
+            background-color: #3b82f6;
+            color: white;
+            border-color: #3b82f6;
+        }
+        .nav-active {
+            color: #3b82f6;
+            font-weight: 600;
+            border-bottom: 2px solid #3b82f6;
+        }
+    </style>
+</head>
+<body class="font-sans antialiased">
+
+    <!-- NAVBAR -->
+    <nav id="navbar" class="glass-nav fixed top-0 left-0 w-full z-50 transition-all duration-300">
+        <div class="max-w-6xl mx-auto px-5 md:px-8 py-3 flex flex-wrap justify-between items-center">
+            <a href="#" class="text-2xl font-display font-bold tracking-tight text-primary">
+                <span class="text-accent">|</span> taard<span class="text-accent">kanra</span>
+            </a>
+            <div class="md:hidden">
+                <button id="menu-toggle" class="text-primary focus:outline-none text-2xl">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+            <div id="menu-links" class="hidden md:flex flex-col md:flex-row w-full md:w-auto mt-4 md:mt-0 space-y-3 md:space-y-0 md:space-x-8 text-base font-medium text-slate-700">
+                <a href="#beranda" class="nav-link hover:text-accent transition px-2 py-1">Beranda</a>
+                <a href="#about" class="nav-link hover:text-accent transition px-2 py-1">About Me</a>
+                <a href="#pendidikan" class="nav-link hover:text-accent transition px-2 py-1">Pendidikan</a>
+                <a href="#skill" class="nav-link hover:text-accent transition px-2 py-1">Skill</a>
+                <a href="#project" class="nav-link hover:text-accent transition px-2 py-1">Proyek</a>
+                <a href="#kontak" class="nav-link hover:text-accent transition px-2 py-1">Kontak</a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="pt-20 md:pt-24">
+
+        
+    <!-- BERANDA -->
+     
+    <section id="beranda" class="max-w-6xl mx-auto px-5 md:px-8 py-12 md:py-20">
+        
+        <div class="flex flex-col-reverse md:flex-row items-center gap-12 animate-[fadeUp_0.5s_ease-out]">
+            <div class="flex-1 text-center md:text-left">
+                
+                <h1 class="text-4xl md:text-5xl font-display font-bold text-primary leading-tight">
+                    Hallo! Saya <span class="text-accent">Tiara</span>
+                </h1>
+                <p class="text-slate-500 text-lg mt-3 mb-2">Siswi PPLG | Web Enthusiast</p>
+                <div class="flex gap-4 mt-4 justify-center md:justify-start text-slate-400">
+    <a href="https://instagram.com/taardkanra" class="hover:text-pink-500 transition text-xl"><i class="fab fa-instagram"></i></a>
+    <a href="https://github.com/" class="hover:text-black transition text-xl"><i class="fab fa-github"></i></a>
+    <a href="mailto:tiararadikhanurman085@gmail.com" class="hover:text-blue-500 transition text-xl"><i class="fas fa-envelope"></i></a>
+</div>
+                
+                <div class="flex flex-wrap gap-4 mt-8 justify-center md:justify-start">
+                    <a href="#project" class="bg-accent hover:bg-accent-glow text-white px-6 py-3 rounded-xl font-medium shadow-lg shadow-blue-200 transition flex items-center gap-2"><i class="fas fa-arrow-right"></i> Lihat Proyek</a>
+                    <a href="#kontak" class="border border-accent text-accent hover:bg-accent/10 px-6 py-3 rounded-xl font-medium transition flex items-center gap-2"><i class="fas fa-comment"></i> Hubungi Saya</a>
+                </div>
+            </div>
+            <div class="flex-1 flex justify-center">
+                <div class="relative w-64 h-64 md:w-80 md:h-80 rounded-full bg-gradient-to-tr from-accent/20 to-accent-light/20 flex items-center justify-center p-2 shadow-xl">
+                    <div class="w-full h-full rounded-full bg-white flex items-center justify-center overflow-hidden border-4 border-white shadow-lg">
+                        <img src="image/foto.jpeg" alt="Foto Tiara" class="w-full h-full object-cover">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+        <!-- ABOUT ME -->
+        <section id="about" class="max-w-6xl mx-auto px-5 md:px-8 py-16 scroll-mt-20">
+    <div class="bg-white/70 rounded-3xl p-8 md:p-12 shadow-sm border border-gray-100 hover-card transition">
+        <div class="flex flex-col items-center">
+            <div class="inline-block text-center">
+                <h2 class="text-3xl md:text-4xl font-display font-bold text-primary section-title">About Me</h2>
+                <div class="w-20 h-1 bg-accent rounded-full mt-2 mx-auto"></div>
+            </div>
+            
+            <div class="mt-10 max-w-4xl text-center md:text-justify space-y-6">
+                <p class="text-slate-600 text-lg leading-relaxed">
+                    Halo! Nama saya <span class="font-semibold text-accent">Tiara</span>. Saya adalah seorang siswi jurusan Pengembangan Perangkat Lunak dan Gim (PPLG) di SMKN 4 Tasikmalaya yang memiliki antusiasme tinggi dalam dunia teknologi, khususnya pada pengembangan web dan desain antarmuka pengguna (UI/UX).
+                </p>
+                
+                <p class="text-slate-600 text-lg leading-relaxed">
+                    Perjalanan saya di dunia pemrograman semakin terasah saat menjalani masa Praktik Kerja Lapangan (PKL) di Access Media. Di sana, saya belajar banyak mengenai kolaborasi tim, belajar desain untuk poster, memahami aplikasi yang dibuat oleh pengembang, teknis pembuatan aplikasi, hingga cara menyusun panduan memakai kodingan. Pengalaman tersebut membentuk saya menjadi pribadi yang lebih teliti dan terbiasa bekerja secara profesional.
+                </p>
+                
+                <p class="text-slate-600 text-lg leading-relaxed">
+                    Selain fokus di bidang teknologi, saya mengikuti pelatihan karate dari 2024 sampai 2025, juga berpengalaman mengikuti kejuaraan karate di 2025. Kedisiplinan, ketangguhan mental, dan semangat pantang menyerah yang saya pelajari dari karate selalu saya terapkan dalam setiap tantangan saat menulis kode. Saya percaya bahwa kombinasi antara logika pemrograman dan dedikasi yang tinggi akan menghasilkan karya yang luar biasa dan bermanfaat bagi banyak orang.
+                </p>
+            </div>
+        </div>
+    </div>
+</section>
+
+        <!-- PENDIDIKAN -->
+        <section id="pendidikan" class="max-w-6xl mx-auto px-5 md:px-8 py-16 scroll-mt-20">
+    <div class="text-center mb-12">
+        <h2 class="text-3xl md:text-4xl font-display font-bold text-primary mt-2">Pendidikan & Sertifikasi</h2>
+        <div class="w-24 h-1 bg-accent mx-auto rounded-full mt-3"></div>
+    </div>
+    <div class="grid md:grid-cols-2 gap-8">
+        <div class="bg-white rounded-2xl p-6 shadow-md border-l-8 border-accent hover-card transition">
+            <div class="flex items-center gap-3 mb-3">
+                <div>
+                    <h3 class="text-xl font-bold text-primary">MI Cimerak</h3>
+                    <p class="text-slate-500 text-sm">• 2015-2020</p>
+                </div>
+            </div>
+            <p class="text-slate-600">Masa di mana saya mulai membangun fondasi karakter, kedisiplinan, dan rasa ingin tahu yang tinggi terhadap hal-hal baru.</p>
+        </div>
+
+        <div class="bg-white rounded-2xl p-6 shadow-md border-l-8 border-accent-light hover-card transition">
+            <div class="flex items-center gap-3 mb-3">
+                <div>
+                    <h3 class="text-xl font-bold text-primary">Juara 3 O2SN Karate Kata</h3>
+                    <p class="text-slate-500 text-sm">• Tingkat Kota - 2025</p>
+                </div>
+            </div>
+            <p class="text-slate-600">Mengikuti Kejuaraan O2SN Karate Kata di SMKN 2 Tasikmalaya sebagai perwakilan sekolah.</p>
+        </div>
+
+<div class="bg-white rounded-2xl p-6 shadow-md border-l-8 border-accent hover-card transition">
+    <div class="flex items-center gap-3 mb-3">
+        <div>
+            <h3 class="text-xl font-bold text-primary">SMPN 17 Tasikmalaya</h3>
+            <p class="text-slate-500 text-sm">• 2021-2023</p>
+        </div>
+    </div>
+    <p class="text-slate-600">Masa di mana saya fokus mendalami pelajaran sekolah dan aktif dalam bidang olahraga. Di jenjang ini, saya mulai melatih kedisiplinan dan semangat kegiatan fisik dan akademik.</p>
+</div>
+
+        <div class="bg-white rounded-2xl p-6 shadow-md border-l-8 border-accent-light hover-card transition">
+            <div class="flex items-center gap-3 mb-3">
+                <div>
+                    <h3 class="text-xl font-bold text-primary">Juara 3 Kejurdo Kumite</h3>
+                    <p class="text-slate-500 text-sm">• Tingkat Kota - 2025</p>
+                </div>
+            </div>
+            <p class="text-slate-600">Mengikuti Kejuaraan Antar Dojo Tingkat Kota di Tasikmalaya Dadaha.</p>
+        </div>
+
+<div class="bg-white rounded-2xl p-6 shadow-md border-l-8 border-accent-light hover-card transition">
+    <div class="flex items-center gap-3 mb-3">
+        <div>
+            <h3 class="text-xl font-bold text-primary">SMKN 4 Tasikmalaya</h3>
+            <p class="text-slate-500 text-sm">• 2024-2026</p>
+        </div>
+    </div>
+    <p class="text-slate-600 leading-relaxed">
+        Fokus mendalami jurusan Pengembangan Perangkat Lunak dan GIM (PPLG) dengan sistem pembelajaran blok. Dalam satu minggu produktif, saya mendedikasikan 4 hari penuh untuk mendalami pemrograman dan 1 hari khusus untuk pengembangan gim. Sementara itu, minggu berikutnya difokuskan pada penguatan akademik dan kegiatan olahraga untuk menjaga keseimbangan antara kemampuan teknis dan kebugaran fisik.
+    </p>
+</div>
+
+        <div class="bg-white rounded-2xl p-6 shadow-md border-l-8 border-blue-500 hover-card transition md:col-span-2">
+            <div class="flex items-center justify-between mb-3">
+                <div class="flex items-center gap-3">
+                    <div class="bg-blue-100 p-3 rounded-lg text-blue-600">
+                        <img src="image/acm.jpeg" alt="Logo Access Media" class="w-6 h-6 object-contain">
+                    </div>
+                    <div>
+                        <h3 class="text-xl font-bold text-primary">Pengalaman Magang</h3>
+                        <p class="text-accent font-medium">Access Media</p>
+                    </div>
+                </div>
+                <p class="text-slate-500 text-sm font-medium bg-slate-100 px-3 py-1 rounded-full">Jan 2025 - Apr 2025</p>
+            </div>
+            <p class="text-slate-600 leading-relaxed">
+                Selama masa Praktik Kerja Lapangan (PKL), di sana, saya belajar banyak mengenai kolaborasi tim, belajar desain yang baik, membuat poster dengan rapi, memahami aplikasi yang dibuat oleh pengembang perusahaan, merancang aplikasi dengan tim, serta menyusun dokumentasi panduan dengan kodingan.
+            </p>
+            <div class="flex flex-wrap gap-2 mt-4">
+                <span class="text-[10px] bg-slate-100 text-slate-600 px-2 py-1 rounded">UI/UX Implementation</span>
+                <span class="text-[10px] bg-slate-100 text-slate-600 px-2 py-1 rounded">Frontend Troubleshooting</span>
+                <span class="text-[10px] bg-slate-100 text-slate-600 px-2 py-1 rounded">Team Collaboration</span>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+
+            </div>
+        </section>
+
+        <!-- SKILL -->
+        <section id="skill" class="max-w-6xl mx-auto px-5 md:px-8 py-16 scroll-mt-20 bg-white/30 rounded-3xl my-8">
+            <div class="text-center mb-12">
+                <span class="text-accent font-semibold"></span>
+                <h2 class="text-3xl md:text-4xl font-display font-bold text-primary mt-2">Skill & Tools</h2>
+                <div class="w-24 h-1 bg-accent mx-auto rounded-full mt-3"></div>
+            </div>
+<div class="flex flex-wrap justify-center gap-3 md:gap-4 mb-12">
+    <span class="badge-skill bg-blue-50 text-slate-700 px-5 py-2 rounded-full text-md font-medium border border-blue-200">HTML</span>
+    <span class="badge-skill bg-blue-50 text-slate-700 px-5 py-2 rounded-full text-md font-medium border border-blue-200">CSS</span>
+    <span class="badge-skill bg-blue-50 text-slate-700 px-5 py-2 rounded-full text-md font-medium border border-blue-200">Figma</span>
+    <span class="badge-skill bg-blue-50 text-slate-700 px-5 py-2 rounded-full text-md font-medium border border-blue-200">Git</span>
+</div>
+            <div class="grid md:grid-cols-2 gap-x-12 gap-y-6">
+                <div><div class="flex justify-between mb-1"><span>Frontend Development</span><span>80%</span></div><div class="w-full bg-gray-200 rounded-full h-2.5"><div class="bg-accent h-2.5 rounded-full" style="width:80%"></div></div></div>
+                <div><div class="flex justify-between mb-1"><span>UI/UX Design</span><span>75%</span></div><div class="w-full bg-gray-200 rounded-full h-2.5"><div class="bg-accent h-2.5 rounded-full" style="width:75%"></div></div></div>
+                <div><div class="flex justify-between mb-1"><span>Backend</span><span>75%</span></div><div class="w-full bg-gray-200 rounded-full h-2.5"><div class="bg-accent h-2.5 rounded-full" style="width:75%"></div></div></div>
+                <div><div class="flex justify-between mb-1"><span>Database Management</span><span>75%</span></div><div class="w-full bg-gray-200 rounded-full h-2.5"><div class="bg-accent h-2.5 rounded-full" style="width:75%"></div></div></div>
+            </div>
+        </section>
+
+        <!-- PROJECT -->
+        <section id="project" class="max-w-6xl mx-auto px-5 md:px-8 py-16 scroll-mt-20">
+            <div class="text-center mb-12">
+                <span class="text-accent font-semibold"></span>
+                <h2 class="text-3xl md:text-4xl font-display font-bold text-primary mt-2">Proyek Unggulan</h2>
+                <div class="w-24 h-1 bg-accent mx-auto rounded-full mt-3"></div>
+            </div>
+            <div class="fex -center gap-8 md:grid md:grid-cols-2 ">
+                <div class="bg-white rounded-2xl overflow-hidden shadow-md hover-card">
+                    <div class="h-48 bg-gradient-to-br from-accent/30 to-indigo-300 flex items-center justify-center">
+                        <img src="image/web.png" alt="">
+                    </div>
+                    <div class="p-5"><h3 class="text-xl font-bold text-primary">Portofolio Website</h3><p class="text-slate-500 mt-2">Membuat website portofolio mnggunakan HTML dan CSS.</p>
+                    <div class="flex gap-3 mt-4"></div></div>
+                </div>
+                <div class="bg-white rounded-2xl overflow-hidden shadow-md hover-card">
+                    <div class="h-48 bg-gradient-to-br from-cyan-400 to-blue-500 flex items-center justify-center">
+                        <img src="image/sertifikat.png" alt="">
+                    </div>
+                    <div class="p-5"><h3 class="text-xl font-bold text-primary">Sistem Sertifikat Digital</h3><p class="text-slate-500 mt-2">Merancang apliksi generate certificate, fokus dibagian membuat panduan memakai menu.</p>
+                    <div class="flex gap-3 mt-4"></div></div>
+                </div>
+               
+            </div>
+        </section>
+
+        <section id="kontak" class="max-w-6xl mx-auto px-5 md:px-8 py-16 scroll-mt-20">
+    <div class="bg-white/70 rounded-3xl p-8 md:p-12 shadow-sm border border-gray-100 hover-card transition flex flex-col items-center">
+        <div class="text-center mb-10">
+            <h2 class="text-3xl md:text-4xl font-display font-bold text-primary section-title">Let's Connect!</h2>
+            <div class="w-20 h-1 bg-accent rounded-full mt-4 mx-auto"></div>
+            <p class="text-slate-500 mt-4 max-w-lg mx-auto">Punya ide seru buat dikerjain bareng atau cuma mau say hi? Let's catch up! Drop a message below! ✨</p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-6 w-full max-w-4xl justify-center">
+            <a href="https://wa.me/628564714144" target="_blank" class="flex flex-col items-center p-8 bg-green-50 rounded-2xl border border-green-100 hover:bg-green-500 hover:text-white transition-all group shadow-sm">
+                <div class="w-14 h-14 bg-green-500 text-white rounded-xl flex items-center justify-center mb-4 text-2xl group-hover:bg-white group-hover:text-green-500 transition-colors">
+                    <i class="fab fa-whatsapp"></i>
+                </div>
+                <span class="font-bold text-lg">WhatsApp</span>
+                <span class="text-sm opacity-70">0856-4714-144</span>
+            </a>
+
+            <a href="https://instagram.com/taardkanra" target="_blank" class="flex flex-col items-center p-8 bg-pink-50 rounded-2xl border border-pink-100 hover:bg-gradient-to-tr hover:from-orange-500 hover:to-pink-600 hover:text-white transition-all group shadow-sm">
+                <div class="w-14 h-14 bg-pink-600 text-white rounded-xl flex items-center justify-center mb-4 text-2xl group-hover:bg-white group-hover:text-pink-600 transition-colors">
+                    <i class="fab fa-instagram"></i>
+                </div>
+                <span class="font-bold text-lg">Instagram</span>
+                <span class="text-sm opacity-70">@taardkanra</span>
+            </a>
+
+            <a href="mailto:tiararadikhanurman085@gmail.com" class="flex flex-col items-center p-8 bg-blue-50 rounded-2xl border border-blue-100 hover:bg-blue-600 hover:text-white transition-all group shadow-sm">
+                <div class="w-14 h-14 bg-blue-600 text-white rounded-xl flex items-center justify-center mb-4 text-2xl group-hover:bg-white group-hover:text-blue-600 transition-colors">
+                    <i class="fas fa-envelope"></i>
+                </div>
+                <span class="font-bold text-lg">Email</span>
+                <span class="text-sm opacity-70">tiararadikhanurman085@gmail.com</span>
+            </a>
+        </div>
+    </div>
+</section>
+
+
+        <!-- ==================== FOOTER DENGAN INSTAGRAM @taardkanra ==================== -->
+        <footer class="text-center py-8 border-t border-gray-200 text-slate-500 text-sm">
+            <div class="max-w-6xl mx-auto px-5">
+                <p class="flex items-center justify-center gap-2 flex-wrap">
+                    <i class="fab fa-instagram text-pink-500 text-lg"></i>
+                    <span>&copy; 2026</span>
+                    <a href="https://instagram.com/taardkanra" target="_blank" class="text-accent hover:text-pink-500 transition font-medium inline-flex items-center gap-1">
+                        @taardkanra
+                    </a>
+                    <span>| All Rights Reserved</span>
+                </p>
+                <div class="flex justify-center gap-6 mt-4">
+                    <a href="#beranda" class="hover:text-accent transition">Beranda</a>
+                    <a href="#about" class="hover:text-accent transition">About</a>
+                    <a href="#skill" class="hover:text-accent transition">Skill</a>
+                    <a href="#project" class="hover:text-accent transition">Proyek</a>
+                    <a href="#kontak" class="hover:text-accent transition">Kontak</a>
+                </div>
+            </div>
+        </footer>
+    </main>
+
+    <script>
+        const menuToggle = document.getElementById('menu-toggle');
+        const menuLinks = document.getElementById('menu-links');
+        if(menuToggle) {
+            menuToggle.addEventListener('click', () => {
+                menuLinks.classList.toggle('hidden');
+                menuLinks.classList.toggle('flex');
+                menuLinks.classList.toggle('flex-col');
+            });
+        }
+
+        const sections = document.querySelectorAll('section[id]');
+        const navLinks = document.querySelectorAll('.nav-link');
+        
+        function setActiveLink() {
+            let current = '';
+            const scrollPos = window.scrollY + 150;
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop;
+                const sectionHeight = section.offsetHeight;
+                if(scrollPos >= sectionTop && scrollPos < sectionTop + sectionHeight) {
+                    current = section.getAttribute('id');
+                }
+            });
+            navLinks.forEach(link => {
+                link.classList.remove('nav-active', 'text-accent', 'font-semibold', 'border-b-2', 'border-accent');
+                link.classList.add('text-slate-700');
+                if(link.getAttribute('href') === `#${current}`) {
+                    link.classList.add('nav-active', 'text-accent', 'font-semibold');
+                    link.style.borderBottom = '2px solid #3b82f6';
+                } else {
+                    link.style.borderBottom = 'none';
+                }
+            });
+        }
+        window.addEventListener('scroll', setActiveLink);
+        window.addEventListener('load', setActiveLink);
+        
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                const targetId = this.getAttribute('href');
+                if(targetId === "#") return;
+                const targetElement = document.querySelector(targetId);
+                if(targetElement) {
+                    e.preventDefault();
+                    targetElement.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                    if(menuLinks && !menuLinks.classList.contains('hidden')) {
+                        menuLinks.classList.add('hidden');
+                        menuLinks.classList.remove('flex');
+                    }
+                }
+            });
+        });
+    </script>
+</body>
+</html>
